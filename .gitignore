@@ -1,0 +1,21 @@
+# Dependency directories
+node_modules/
+npm-debug.log
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Uploaded / Encrypted files
+encrypted/
+uploads/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Optional IDE profiles
+.vscode/
